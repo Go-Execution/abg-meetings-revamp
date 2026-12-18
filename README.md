@@ -2,6 +2,9 @@
 
 A working, responsive homepage concept for American-British Global Meetings & Events.
 
+**Live preview:** https://abg-meetings-revamp.vercel.app/  
+**Public repository:** https://github.com/Go-Execution/abg-meetings-revamp
+
 ## Run locally
 
 ```bash
@@ -10,6 +13,7 @@ npm run dev
 ```
 
 Open the URL printed by Vite. `npm run build` creates a production bundle in `dist/`.
+The linked Vercel project deploys updates from the `main` branch.
 
 ## Design direction
 
